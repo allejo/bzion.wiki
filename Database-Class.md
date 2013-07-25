@@ -2,12 +2,12 @@
 This class is used in order to interact with the database and should only use prepared statements for security measures.
 
 ### Functions
-    closeConnection()
+#####closeConnection()
 > **Description**
 >
 > Will close the current connection to the database. _Note, this function is automatically called after the page has loaded._
 
-    getInsertId()
+#####getInsertId()
 > **Description**
 >
 > Gets the last inserted ID
@@ -16,7 +16,7 @@ This class is used in order to interact with the database and should only use pr
 >
 > `Integer` Returns the unique row ID of the last row inserted.
 
-    isConnected()
+#####isConnected()
 > **Description**
 >
 > Checks if the connection to the database is still available
@@ -25,7 +25,7 @@ This class is used in order to interact with the database and should only use pr
 >
 > `Boolean` Returns true if the connection is still active
 
-    query($statement)
+#####query($statement)
 > **Description**
 >
 > Executes a SQL query
@@ -38,7 +38,7 @@ This class is used in order to interact with the database and should only use pr
 >
 > `Array or False` - Returns the array of elements retrieved from the query, the column names will be the keys to this array. _Note, if the query was an insert, update, or delete, this will return false._
 
-    query($statement, $typedef, $params)
+#####query($statement, $typedef, $params)
 > **Description**
 >
 > Executes a SQL query
