@@ -1,9 +1,12 @@
 Here you'll find the documentation of all the classes we use, what they do, and examples. Anyone is welcome to use this information to provide custom functionality or modifications for their own websites.
 
 ### Available Classes
-* <a href="https://github.com/allejo/bzion/wiki/Database-Class">Database</a>
-* Match
-* Player
-* Team
+_Note: All of these pages are automatically generated through phpDocs_
 
-_Still a lot to do_
+* <a href="https://github.com/allejo/bzion/wiki/Class-Ban">Ban</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Database">Database</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Mail">Mail</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Match">Match</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Player">Player</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Server">Mail</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Team">Team</a>
