@@ -11,7 +11,7 @@
 #### __construct
 
 <code>
-[MySQLi](http://php.net/manual/en/class.mysqli.php) __construct()
+[Database](Database) __construct()
 </code>
 
 Create a new connection to the database
@@ -54,12 +54,12 @@ Get the unique row ID of the last row that was inserted
 mixed query($query, $typeDef, $params)
 </code>
 
-Prepares and executes a MySQL prepared statement
+Prepares and executes a MySQL prepared statement. <em>Second two parameters are optional when using this function to execute a query with no placeholders.</em>
 
 ##### Arguments
 
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$query</td><td>string</td><td>The prepared SQL statement that will be executed</td></tr><tr><td>$typeDef</td><td>string</td><td>The types of values that will be passed through the prepared statement. One letter per parameter</td></tr><tr><td>$params</td><td>array</td><td>The array of values that will be binded to the prepared statement</td></tr></table>
+  </tr><tr><td>$query</td><td>string</td><td>The prepared SQL statement that will be executed</td></tr><tr><td>$typeDef</td><td>string</td><td>(Optional) The types of values that will be passed through the prepared statement. One letter per parameter</td></tr><tr><td>$params</td><td>array</td><td>(Optional) The array of values that will be binded to the prepared statement</td></tr></table>
 

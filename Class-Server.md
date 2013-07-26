@@ -38,58 +38,58 @@ Overload __set to update instance variables and database
     <th>Name</th><th>Type</th><th>Description</th>
   </tr><tr><td>$name</td><td>string</td><td>The variable's name</td></tr><tr><td>$value</td><td>mixed</td><td>The variable's new value</td></tr></table>
 
-#### force_update
+#### forceUpdate
 
 <code>
- force_update()
+ forceUpdate()
 </code>
 
 Update the server with current bzfquery information
 
-#### is_online
+#### isOnline
 
 <code>
-bool is_online()
+bool isOnline()
 </code>
 
 Checks if the server is online (listed on the public list server)
 
-#### has_players
+#### hasPlayers
 
 <code>
-bool has_players()
+bool hasPlayers()
 </code>
 
 Checks if the server has players
 
-#### num_players
+#### numPlayers
 
 <code>
-int num_players()
+int numPlayers()
 </code>
 
 Gets the number of players on the server
 
-#### get_players
+#### getPlayers
 
 <code>
-array get_players()
+array getPlayers()
 </code>
 
 Gets the players on the server
 
-#### stale_info
+#### staleInfo
 
 <code>
-bool stale_info()
+bool staleInfo()
 </code>
 
 Checks if the last update is older than the update interval
 
-#### server_ip
+#### serverIp
 
 <code>
-string server_ip()
+string serverIp()
 </code>
 
 Gets the server's ip address
