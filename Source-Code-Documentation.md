@@ -5,6 +5,7 @@ _Note: All of these pages are automatically generated through phpDocs_
 
 * <a href="https://github.com/allejo/bzion/wiki/Class-Ban">Ban</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Database">Database</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Invitation">Invitation</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Mail">Mail</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Match">Match</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Player">Player</a>
