@@ -24,6 +24,14 @@ Create a new connection to the database
 
 
 
+#### getInstance
+
+<code>
+[Database](Database) getInstance()
+</code>
+
+Get an instance of the Database object
+
 #### closeConnection
 
 <code>

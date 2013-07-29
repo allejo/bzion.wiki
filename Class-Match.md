@@ -26,7 +26,7 @@ Construct a new Match
 #### enterMatch
 
 <code>
- enterMatch($a, $b, $a_points, $b_points, $duration, $timestamp)
+[Match](Match) enterMatch($a, $b, $a_points, $b_points, $duration, $timestamp)
 </code>
 
 Enter a new match to the database
@@ -41,7 +41,7 @@ Enter a new match to the database
 #### calculateEloDiff
 
 <code>
- calculateEloDiff($a_elo, $b_elo, $a_points, $b_points, $duration)
+int calculateEloDiff($a_elo, $b_elo, $a_points, $b_points, $duration)
 </code>
 
 Calculate the ELO score difference
