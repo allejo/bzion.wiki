@@ -26,10 +26,17 @@ Construct a new Header object
 #### draw
 
 <code>
- draw()
+ draw($title)
 </code>
 
 Draw the header
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$title</td><td>string</td><td>The page's title</td></tr></table>
 
 #### go
 

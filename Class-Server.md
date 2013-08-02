@@ -23,20 +23,20 @@ Construct a new Server
     <th>Name</th><th>Type</th><th>Description</th>
   </tr><tr><td>$id</td><td>int</td><td>The server's id</td></tr></table>
 
-#### __set
+#### addServer
 
 <code>
- __set($name, $value)
+[Mail](Mail) addServer($name, $address, $owner)
 </code>
 
-Overload __set to update instance variables and database
+Add a new server
 
 ##### Arguments
 
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$name</td><td>string</td><td>The variable's name</td></tr><tr><td>$value</td><td>mixed</td><td>The variable's new value</td></tr></table>
+  </tr><tr><td>$name</td><td>string</td><td>The name of the server</td></tr><tr><td>$address</td><td>string</td><td>The address of the server (e.g: server.com:5155)</td></tr><tr><td>$owner</td><td>int</td><td>The BZID of the server owner</td></tr></table>
 
 #### forceUpdate
 

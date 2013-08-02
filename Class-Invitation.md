@@ -14,14 +14,14 @@
  __construct($id)
 </code>
 
-Construct a new Team
+Construct a new invite
 
 ##### Arguments
 
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$id</td><td>int</td><td>The team's id</td></tr></table>
+  </tr><tr><td>$id</td><td>int</td><td>The invite's id</td></tr></table>
 
 #### sendInvite
 

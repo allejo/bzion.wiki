@@ -22,7 +22,7 @@ Create a new connection to the database
  __destruct()
 </code>
 
-
+Destroy this connection to the database
 
 #### getInstance
 
@@ -70,4 +70,50 @@ Prepares and executes a MySQL prepared statement. <em>Second two parameters are 
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
   </tr><tr><td>$query</td><td>string</td><td>The prepared SQL statement that will be executed</td></tr><tr><td>$typeDef</td><td>string</td><td>(Optional) The types of values that will be passed through the prepared statement. One letter per parameter</td></tr><tr><td>$params</td><td>array</td><td>(Optional) The array of values that will be binded to the prepared statement</td></tr></table>
+
+#### writeToDebug
+
+<code>
+ writeToDebug()
+</code>
+
+Writes the specified string to the log file if logging is enabled
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td></td><td>[The](http://php.net/manual/en/class.the.php)</td><td>string that will be written</td></tr></table>
+
+#### printDebug
+
+<code>
+ printDebug()
+</code>
+
+Outputs the specified string if debugging is enabled
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td></td><td>[The](http://php.net/manual/en/class.the.php)</td><td>string that will be shown</td></tr></table>
+
+#### debug
+
+<code>
+ debug($error, $id)
+</code>
+
+Calls the two debug functions (debug to file & screen), feeding them
+with fancy messages
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$error</td><td></td><td>The error string</td></tr><tr><td>$id</td><td></td><td>The error ID</td></tr></table>
 

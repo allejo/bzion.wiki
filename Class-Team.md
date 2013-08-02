@@ -23,21 +23,6 @@ Construct a new Team
     <th>Name</th><th>Type</th><th>Description</th>
   </tr><tr><td>$id</td><td>int</td><td>The team's id</td></tr></table>
 
-#### __set
-
-<code>
- __set($name, $value)
-</code>
-
-Overload __set to update instance variables and database
-
-##### Arguments
-
-<table>
-  <tr>
-    <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$name</td><td>string</td><td>The variable's name</td></tr><tr><td>$value</td><td>mixed</td><td>The variable's new value</td></tr></table>
-
 #### createTeam
 
 <code>
@@ -53,26 +38,120 @@ Create a new team
     <th>Name</th><th>Type</th><th>Description</th>
   </tr><tr><td>$name</td><td>string</td><td>The name of the team</td></tr><tr><td>$leader</td><td>int</td><td>The BZID of the person creating the team, also the leader</td></tr><tr><td>$avatar</td><td>string</td><td>The URL to the team's avatar</td></tr><tr><td>$description</td><td>string</td><td>The team's description</td></tr></table>
 
-#### members
+#### getMembers
 
 <code>
-array members()
+array getMembers($select)
 </code>
 
 Get the members on the team
-
-#### generateAlias
-
-<code>
-string|[Null](http://php.net/manual/en/class.null.php) generateAlias($name)
-</code>
-
-Generate a URL-friendly unique alias for a team name
 
 ##### Arguments
 
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$name</td><td>string</td><td>The original team name</td></tr></table>
+  </tr><tr><td>$select</td><td>string</td><td>A comma separated list of fields to get</td></tr></table>
+
+#### getNumMembers
+
+<code>
+int getNumMembers()
+</code>
+
+Get the number of members on the team
+
+#### getNumTotalMatches
+
+<code>
+int getNumTotalMatches()
+</code>
+
+Get the total number of matches this team has played
+
+#### getElo
+
+<code>
+int getElo()
+</code>
+
+Get the current elo of the team
+
+#### getName
+
+<code>
+string getName()
+</code>
+
+Get the name of the team
+
+#### getActivity
+
+<code>
+[double](http://php.net/manual/en/class.double.php) getActivity()
+</code>
+
+Get the activity of the team
+
+#### getURL
+
+<code>
+string getURL()
+</code>
+
+Get the URL that points to the team's page
+
+#### getLeader
+
+<code>
+string getLeader()
+</code>
+
+Get the leader of the team
+
+#### getCreationDate
+
+<code>
+string getCreationDate()
+</code>
+
+Get the creation date of the team
+
+#### addMember
+
+<code>
+ addMember($bzid)
+</code>
+
+Adds a new member to the team
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$bzid</td><td>int</td><td>The bzid of the player to add to the team</td></tr></table>
+
+#### getTeams
+
+<code>
+mixed getTeams()
+</code>
+
+Get all the teams in the database that are not disabled or deleted
+
+#### getFromAlias
+
+<code>
+[Team](Team) getFromAlias($alias)
+</code>
+
+Gets a team object from the supplied alias
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$alias</td><td>string</td><td>The team's alias</td></tr></table>
 
