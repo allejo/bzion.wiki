@@ -4,10 +4,15 @@ Here you'll find the documentation of all the classes we use, what they do, and 
 _Note: All of these pages are automatically generated through phpDocs_
 
 * <a href="https://github.com/allejo/bzion/wiki/Class-Ban">Ban</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Controller">Controller</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Database">Database</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Footer">Footer</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Header">Header</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Invitation">Invitation</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Mail">Mail</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Match">Match</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-News">News</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Player">Player</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Server">Server</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Team">Team</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Visit">Visit</a>
