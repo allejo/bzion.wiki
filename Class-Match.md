@@ -128,7 +128,7 @@ Calculate the ELO score difference
 #### getMatches
 
 <code>
-mixed getMatches()
+array getMatches()
 </code>
 
 Get all the matches in the database that arent disabled or deleted

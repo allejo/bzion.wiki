@@ -95,7 +95,7 @@ Determine if a player exists in the database
 #### getPlayers
 
 <code>
-mixed getPlayers()
+array getPlayers()
 </code>
 
 Get all the players in the database that have an active status

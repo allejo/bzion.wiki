@@ -101,6 +101,14 @@ string getURL()
 
 Get the URL that points to the team's page
 
+#### getMatchesURL
+
+<code>
+string getMatchesURL()
+</code>
+
+Get the URL that points to the team's list of matches
+
 #### getLeader
 
 <code>
@@ -132,10 +140,33 @@ Adds a new member to the team
     <th>Name</th><th>Type</th><th>Description</th>
   </tr><tr><td>$bzid</td><td>int</td><td>The bzid of the player to add to the team</td></tr></table>
 
+#### removeMember
+
+<code>
+ removeMember($bzid)
+</code>
+
+Removes a member from the team
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$bzid</td><td>int</td><td>The bzid of the player to remove</td></tr></table>
+
+#### getMatches
+
+<code>
+array getMatches()
+</code>
+
+Get the matches this team has participated in
+
 #### getTeams
 
 <code>
-mixed getTeams()
+array getTeams()
 </code>
 
 Get all the teams in the database that are not disabled or deleted
