@@ -26,7 +26,7 @@ Construct a new Server
 #### addServer
 
 <code>
-[Mail](Mail) addServer($name, $address, $owner)
+[Mail](http://php.net/manual/en/class.mail.php) addServer($name, $address, $owner)
 </code>
 
 Add a new server
