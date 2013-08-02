@@ -12,6 +12,7 @@ _Note: All of these pages are automatically generated through phpDocs_
 * <a href="https://github.com/allejo/bzion/wiki/Class-Message">Message</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Match">Match</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-News">News</a>
+* <a href="https://github.com/allejo/bzion/wiki/Class-Page">Page</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Player">Player</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Server">Server</a>
 * <a href="https://github.com/allejo/bzion/wiki/Class-Team">Team</a>
