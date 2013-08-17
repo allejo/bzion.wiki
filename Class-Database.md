@@ -56,6 +56,21 @@ int getInsertId()
 
 Get the unique row ID of the last row that was inserted
 
+#### getType
+
+<code>
+string getType($value)
+</code>
+
+Get the type a $value
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$value</td><td>mixed</td><td>The value to test or an array of values</td></tr></table>
+
 #### query
 
 <code>
@@ -69,7 +84,7 @@ Prepares and executes a MySQL prepared statement. <em>Second two parameters are 
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$query</td><td>string</td><td>The prepared SQL statement that will be executed</td></tr><tr><td>$typeDef</td><td>string</td><td>(Optional) The types of values that will be passed through the prepared statement. One letter per parameter</td></tr><tr><td>$params</td><td>array</td><td>(Optional) The array of values that will be binded to the prepared statement</td></tr></table>
+  </tr><tr><td>$query</td><td>string</td><td>The prepared SQL statement that will be executed</td></tr><tr><td>$typeDef</td><td>string</td><td>(Optional) The types of values that will be passed through the prepared statement. One letter per parameter</td></tr><tr><td>$params</td><td>mixed|array</td><td>(Optional) The array of values that will be binded to the prepared statement</td></tr></table>
 
 #### writeToDebug
 

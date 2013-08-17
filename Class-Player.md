@@ -49,7 +49,7 @@ Get the player's username
 #### getTeam
 
 <code>
-int getTeam()
+[Team](Team) getTeam()
 </code>
 
 Get the player's team

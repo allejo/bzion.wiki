@@ -84,13 +84,53 @@ Gets the players on the server
 bool staleInfo()
 </code>
 
-Checks if the last update is older than the update interval
+Checks if the last update is older than or equal to the update interval
 
-#### serverIp
+#### getServerIp
 
 <code>
-string serverIp()
+string getServerIp()
 </code>
 
 Gets the server's ip address
+
+#### getName
+
+<code>
+ getName()
+</code>
+
+
+
+#### getAddress
+
+<code>
+ getAddress()
+</code>
+
+
+
+#### getUpdated
+
+<code>
+ getUpdated()
+</code>
+
+
+
+#### lastUpdate
+
+<code>
+ lastUpdate()
+</code>
+
+
+
+#### getServers
+
+<code>
+array getServers()
+</code>
+
+Get all the servers in the database that have an active status
 

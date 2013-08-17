@@ -11,7 +11,7 @@
 #### __construct
 
 <code>
- __construct($id, $table, $column)
+ __construct($id, $column)
 </code>
 
 Construct a new Controller
@@ -21,7 +21,7 @@ Construct a new Controller
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$id</td><td>int</td><td>The ID of the object to look for</td></tr><tr><td>$table</td><td>int</td><td>The name of the DB table used for queries</td></tr><tr><td>$column</td><td>string</td><td>The column to use to identify separate database entries</td></tr></table>
+  </tr><tr><td>$id</td><td>int</td><td>The ID of the object to look for</td></tr><tr><td>$column</td><td>string</td><td>The column to use to identify separate database entries</td></tr></table>
 
 #### update
 
@@ -53,6 +53,30 @@ Delete the object
 </code>
 
 Permanently delete the object from the database
+
+#### getId
+
+<code>
+int getId()
+</code>
+
+Get an object's database ID
+
+#### isValid
+
+<code>
+bool isValid()
+</code>
+
+See if an object is valid
+
+#### invalid
+
+<code>
+ invalid()
+</code>
+
+Generate an invalid object
 
 #### generateAlias
 

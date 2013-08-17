@@ -112,7 +112,7 @@ Get the URL that points to the team's list of matches
 #### getLeader
 
 <code>
-string getLeader()
+[Player](Player) getLeader()
 </code>
 
 Get the leader of the team

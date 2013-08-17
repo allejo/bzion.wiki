@@ -26,7 +26,7 @@ Construct a new message
 #### sendMessage
 
 <code>
-[Message](Message) sendMessage($to, $from, $subject, $message, $status)
+[Message](Message) sendMessage($to, $from, $message, $status)
 </code>
 
 Create a new message
@@ -36,5 +36,20 @@ Create a new message
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$to</td><td>int</td><td>The BZID of the receiver</td></tr><tr><td>$from</td><td>int</td><td>The BZID of the sender</td></tr><tr><td>$subject</td><td>string</td><td>The subject of the message</td></tr><tr><td>$message</td><td>string</td><td>The body of the message</td></tr><tr><td>$status</td><td>string</td><td>The status of the message - can be 'sent', 'hidden', 'deleted' or 'reported'</td></tr></table>
+  </tr><tr><td>$to</td><td>int</td><td>The id of the group the message is sent to</td></tr><tr><td>$from</td><td>int</td><td>The BZID of the sender</td></tr><tr><td>$message</td><td>string</td><td>The body of the message</td></tr><tr><td>$status</td><td>string</td><td>The status of the message - can be 'sent', 'hidden', 'deleted' or 'reported'</td></tr></table>
+
+#### getMessages
+
+<code>
+array getMessages($id)
+</code>
+
+Get all the messages in the database that are not disabled or deleted
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$id</td><td>int</td><td>The id of the group whose messages are being retrieved</td></tr></table>
 
