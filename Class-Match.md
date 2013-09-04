@@ -34,7 +34,7 @@ Get the timestamp of the match
 #### getTeamA
 
 <code>
-int getTeamA()
+[Team](Team) getTeamA()
 </code>
 
 Get the first team involved in the match
@@ -42,7 +42,7 @@ Get the first team involved in the match
 #### getTeamB
 
 <code>
-int getTeamB()
+[Team](Team) getTeamB()
 </code>
 
 Get the second team involved in the match

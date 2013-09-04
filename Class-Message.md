@@ -23,6 +23,30 @@ Construct a new message
     <th>Name</th><th>Type</th><th>Description</th>
   </tr><tr><td>$id</td><td>int</td><td>The message's id</td></tr></table>
 
+#### getContent
+
+<code>
+string getContent()
+</code>
+
+Get the content of the message
+
+#### getAuthor
+
+<code>
+[Player](Player) getAuthor()
+</code>
+
+Gets the creator of the message
+
+#### getCreationDate
+
+<code>
+string getCreationDate()
+</code>
+
+Gets a human-readable representation of the time when the message was sent
+
 #### sendMessage
 
 <code>

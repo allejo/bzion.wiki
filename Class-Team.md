@@ -77,6 +77,21 @@ int getElo()
 
 Get the current elo of the team
 
+#### changeElo
+
+<code>
+ changeElo($adjust)
+</code>
+
+Increase or decrease the ELO of the team
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$adjust</td><td>int</td><td>The value to be added to the current ELO (negative to substract)</td></tr></table>
+
 #### getName
 
 <code>

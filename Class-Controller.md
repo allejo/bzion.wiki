@@ -73,7 +73,7 @@ See if an object is valid
 #### invalid
 
 <code>
- invalid()
+[Controller](Controller) invalid()
 </code>
 
 Generate an invalid object

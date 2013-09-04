@@ -121,10 +121,11 @@ Gets the server's ip address
 #### lastUpdate
 
 <code>
- lastUpdate()
+string lastUpdate()
 </code>
 
-
+Returns the amount of time passed since the server was
+last updated in a human-readable form
 
 #### getServers
 

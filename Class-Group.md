@@ -47,6 +47,21 @@ string getURL()
 
 Get the URL that points to the group's page
 
+#### getMembers
+
+<code>
+array getMembers($hideSelf)
+</code>
+
+Get a list containing the BZIDs of each member of the group
+
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$hideSelf</td><td>bool</td><td>Whether to hide the currently logged in player</td></tr></table>
+
 #### createGroup
 
 <code>
