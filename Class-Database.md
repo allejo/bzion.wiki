@@ -99,7 +99,7 @@ Writes the specified string to the log file if logging is enabled
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td></td><td>[The](http://php.net/manual/en/class.the.php)</td><td>string that will be written</td></tr></table>
+  </tr><tr><td></td><td>string</td><td>The string that will be written</td></tr></table>
 
 #### printDebug
 
@@ -114,7 +114,7 @@ Outputs the specified string if debugging is enabled
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td></td><td>[The](http://php.net/manual/en/class.the.php)</td><td>string that will be shown</td></tr></table>
+  </tr><tr><td></td><td>string</td><td>The string that will be shown</td></tr></table>
 
 #### debug
 
@@ -130,5 +130,5 @@ with fancy messages
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$error</td><td></td><td>The error string</td></tr><tr><td>$id</td><td></td><td>The error ID</td></tr></table>
+  </tr><tr><td>$error</td><td>string</td><td>The error string</td></tr><tr><td>$id</td><td>int</td><td>The error ID</td></tr></table>
 
