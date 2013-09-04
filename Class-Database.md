@@ -89,7 +89,7 @@ Prepares and executes a MySQL prepared statement. <em>Second two parameters are 
 #### writeToDebug
 
 <code>
- writeToDebug()
+ writeToDebug($string)
 </code>
 
 Writes the specified string to the log file if logging is enabled
@@ -99,12 +99,12 @@ Writes the specified string to the log file if logging is enabled
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td></td><td>string</td><td>The string that will be written</td></tr></table>
+  </tr><tr><td>$string</td><td>string</td><td>The string that will be written</td></tr></table>
 
 #### printDebug
 
 <code>
- printDebug()
+ printDebug($string)
 </code>
 
 Outputs the specified string if debugging is enabled
@@ -114,7 +114,7 @@ Outputs the specified string if debugging is enabled
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td></td><td>string</td><td>The string that will be shown</td></tr></table>
+  </tr><tr><td>$string</td><td>string</td><td>The string that will be shown</td></tr></table>
 
 #### debug
 
