@@ -29,7 +29,7 @@ Add a new JS script to the list
 <table>
   <tr>
     <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$url</td><td></td><td>The URL of the script, relative to the base URL (e.g: js/messages.js)</td></tr></table>
+  </tr><tr><td>$url</td><td>string</td><td>The URL of the script, relative to the base URL (e.g: js/messages.js)</td></tr></table>
 
 #### draw
 
