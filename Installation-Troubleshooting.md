@@ -1,0 +1,17 @@
+## Ubuntu 14.04
+
+### Find your php.ini file
+
+    php -i | grep php.ini
+
+Execute this command and it'll show you the location of the `php.ini` file.
+
+### MySQLi not found
+
+You may see an error stating that 'mysqli' cannot be found for a class.
+
+    PHP Fatal error:  Class 'mysqli' not found in /var/www/html/bzion/src/Database.php on line 45
+
+If you are using Ubuntu 14.04, then the MySQLi extension isn't enabled by default so it cannot be accessed by our Database class, which uses MySQLi to connect to the database. In order to enable PHP to use MySQLi you have to uncomment (remove the `;`) the following line in the `php.ini` file.
+
+    mysqli.allow_local_infile = On
