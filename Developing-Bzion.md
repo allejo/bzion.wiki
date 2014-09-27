@@ -26,3 +26,9 @@ chmod -R a+rwx app/cache
 
 ## Running tests
 Running tests on bzion is as simple as a `phpunit` or `tests/runTests.sh` command.
+
+## Reading the configuration parameters
+```bash
+app/console cont:debug --parameters | grep bzion
+```
+
