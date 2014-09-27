@@ -29,6 +29,7 @@ Running tests on bzion is as simple as a `phpunit` or `tests/runTests.sh` comman
 
 ## Reading the configuration parameters
 ```bash
-app/console cont:debug --parameters | grep bzion
+app/console config:dump bzion # List all parameters in YAML format
+app/console container:debug --parameters | grep bzion # List all parameters with their parameter names
 ```
 
