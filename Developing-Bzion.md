@@ -13,10 +13,10 @@ That command should download and install the dependencies needed to develop with
 
 ### Using a development environment
 In _bzion-config.php_, find the line:
-```php
-DEFINE("DEVELOPMENT", 0); // Whether to enable some functions which make debugging easier
+```yaml
+    development: false
 ```
-Convert the `0` into a `1` (or `2`, if you want the profiler), so that some useful debug functions are enabled, such as the ability to log into BZFlag with your local IP address.
+Convert the `false` into a `force`, so that some useful debug functions are enabled, such as the ability to log into BZFlag with your local IP address.
 
 ### Setting up the cache
 If you get errors about the cache folder not being writeable, you should make sure that the user of your web server has write permissions for the `app/cache` directory. A naive option is to give everyone full permissions:
