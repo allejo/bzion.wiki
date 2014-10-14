@@ -12,7 +12,7 @@ php composer.phar install
 That command should download and install the dependencies needed to develop with PHP.
 
 ### Using a development environment
-In _bzion-config.php_, find the line:
+In _app/config.yml_, find the line:
 ```yaml
     development: false
 ```
@@ -32,4 +32,17 @@ Running tests on bzion is as simple as a `phpunit` or `tests/runTests.sh` comman
 app/console config:dump bzion # List all parameters in YAML format
 app/console container:debug --parameters | grep bzion # List all parameters with their parameter names
 ```
+## Adding entries to the changelog
+The _app/changelog.yml_ file contains a list of changes sorted by date and type (features, bugfixes and miscellaneous notes). This allows us to automatically show everything that has changed to webmasters after every pull, and possibly grab their attention concerning various issues.
 
+You can add entries to the changelog either by manually editing the _app/changelog.yml_ file, or by using the `bzion:log` command:
+```bash
+app/console bzion:log
+# or
+app/console bzion:log bug "Fixed segfault on invalid bread flavor"
+```
+
+To test your changes, just run:
+```bash
+app/console bzion:changes -d "this week"
+```
