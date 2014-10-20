@@ -1,1 +1,0 @@
-Here you'll find the documentation of all the classes we use, what they do, and examples. Anyone is welcome to use this information to provide custom functionality or modifications for their own websites. All of the documentation for classes can be found [here](http://helit.org/bziondoc/phpdoc/).
