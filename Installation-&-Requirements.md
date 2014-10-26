@@ -86,8 +86,14 @@
     app/console cache:clear -e prod
     ```
 
-9. Make sure that the app and web/assets/imgs/avatars/ directories
-   are writable by you and the web server:
+9. Initialize the changelog so that you don't see what changed before your installation
+
+    ```bash
+    app/console bzion:changes --read
+    ```
+
+10. Make sure that the app and web/assets/imgs/avatars/ directories
+    are writable by you and the web server:
 
    1. First get the current web server user.
 
@@ -108,8 +114,8 @@
       sudo chmod +a "$HTTPDUSER allow delete,write,append,file_inherit,directory_inherit" app web/assets/imgs/avatars/
       sudo chmod +a "`whoami` allow delete,write,append,file_inherit,directory_inherit" app web/assets/imgs/avatars/
       ```
-10. Point your web server to the `web` folder in the BZiON root directory
-11. Make sure that everything works and congratulate yourself for the hard work
+11. Point your web server to the `web` folder in the BZiON root directory
+12. Make sure that everything works and congratulate yourself for the hard work
 
     ```bash
     composer success
