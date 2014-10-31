@@ -1,3 +1,5 @@
+[Home](https://github.com/allejo/bzion/wiki)
+
 ## Installation
 
 - [Requirements](https://github.com/allejo/bzion/wiki/Installation-Requirements)
