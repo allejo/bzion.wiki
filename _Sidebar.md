@@ -1,4 +1,5 @@
-[Home](https://github.com/allejo/bzion/wiki)
+## General
+- [Home](https://github.com/allejo/bzion/wiki)
 
 ## Installation
 
