@@ -1,4 +1,7 @@
-## Guided installation
+There are two methods for installing BZiON, a guided method and a manual method. The guided method uses Composer to lead you through all of the manual steps with prompts to that will lead you through database migration and setting up your configuration file.
+
+#### Guided installation
+
 1. If you do not have PHP Composer installed, install it
 
     ```bash
@@ -39,7 +42,8 @@
 
 5. Point your web server to the `web` folder in the BZiON root directory
 
-## Manual installation
+#### Manual installation
+
 1. Clone BZiON and visit its directory if you haven't done that already
 
     ```bash
