@@ -122,5 +122,5 @@ There are two methods for installing BZiON, a guided method and a manual method.
 12. Make sure that everything works and congratulate yourself for the hard work
 
     ```bash
-    composer success
+    app/console bzion:success
     ```
