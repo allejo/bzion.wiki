@@ -1,5 +1,6 @@
 ## General
 - [Home](https://github.com/allejo/bzion/wiki)
+- [Browser Requirements](https://github.com/allejo/bzion/wiki/Browser-Requirements)
 
 ## Installation
 
