@@ -12,3 +12,8 @@ Like all code, BZiON has its own requirements so make sure you meet all these re
 - php5-gd
 - php5-curl
 - php5-xsl
+
+### Apache Modules
+
+- mod_rewrite
+- mod_cloudflare
