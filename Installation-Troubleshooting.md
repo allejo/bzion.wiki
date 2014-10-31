@@ -1,12 +1,14 @@
-## Ubuntu 14.04
+Help us help you! In this article, you'll find common installation issues and
 
-### Find your php.ini file
+#### How to find your php.ini file
 
     php -i | grep php.ini
 
 Execute this command and it'll show you the location of the `php.ini` file.
 
-### MySQLi not found
+### Ubuntu 14.04
+
+#### MySQLi not found
 
 You may see an error stating that 'mysqli' cannot be found for a class.
 
