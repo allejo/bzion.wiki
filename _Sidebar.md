@@ -3,9 +3,9 @@
 - [Guided](https://github.com/allejo/bzion/wiki/Installation#guided-installation)
 - [Manual](https://github.com/allejo/bzion/wiki/Installation#manual-installation)
 - [Information](https://github.com/allejo/bzion/wiki/Installation-Notes)
-- Troubleshooting
+- [Troubleshooting](https://github.com/allejo/bzion/wiki/Installation-Troubleshooting)
 
 ## Development
 
-- Getting Started
+- [Getting Started](https://github.com/allejo/bzion/wiki/Developing-Bzion)
 - Documentation
