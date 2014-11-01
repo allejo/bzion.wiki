@@ -33,9 +33,10 @@ app/console config:dump bzion # List all parameters in YAML format
 app/console container:debug --parameters | grep bzion # List all parameters with their parameter names
 ```
 ## Adding entries to the changelog
-The _app/changelog.yml_ file contains a list of changes sorted by date and type (features, bugfixes and miscellaneous notes). This allows us to automatically show everything that has changed to webmasters after every pull, and possibly grab their attention concerning various issues.
+The changelog of the project can be found at the _app/changelog.yml_ file, which is stored in a format readable both by humans and PHP. All new entries to the changelog are automatically displayed after a successful upgrade, allowing us to show everything that has changed to webmasters and possibly grab their attention concerning various issues.
 
-You can add entries to the changelog either by manually editing the _app/changelog.yml_ file, or by using the `bzion:log` command:
+The changelog file contains a list of changes sorted by type (features, bugfixes and miscellaneous notes) and date -- to add new entries, you can either edit it manually, or simply use the `bzion:log` command:
+
 ```bash
 app/console bzion:log
 # or
