@@ -81,7 +81,7 @@ There are two methods for installing BZiON, a guided method and a manual method.
 7. Apply the database migrations
 
     ```bash
-    composer migrate-database
+    vendor/bin/phinx migrate -e main
     ```
 
 8. Clear the cache for the production environment
