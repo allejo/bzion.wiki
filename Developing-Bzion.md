@@ -25,7 +25,19 @@ chmod -R a+rwx app/cache
 ```
 
 ## Running tests
-Running tests on bzion is as simple as a `phpunit` or `tests/runTests.sh` command.
+First of all, you need to update your config with a database for testing (that can be the same as your regular database) -- just add the following to `app/config.yml`:
+```yaml
+    testing:
+        host: localhost
+        database: bzion_testing
+        username: bzion_tester
+        password: password
+```
+And then set up the database structures:
+```bash
+composer migrate-database testing
+```
+After that, running tests on bzion is as simple as a `phpunit` or `tests/runTests.sh` command.
 
 ## Reading the configuration parameters
 ```bash
