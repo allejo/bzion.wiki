@@ -69,7 +69,7 @@ There are two methods for installing BZiON, a guided method and a manual method.
     ```bash
     composer install --no-dev -o
     ```
-<small>The `--no-dev` option tells composer to only install dependencies required for production and ignore debugging, testing, code documentation or any other development-specific packages. `-o` will optimize PHP class autoloading at the expense of some RAM in order to make server responses faster (~10 ms, saving 12% of the processing time of most requests.</small>
+<small>The `--no-dev` option tells composer to only install dependencies required for production and ignore debugging, testing, code documentation or any other development-specific packages. `-o` will optimize PHP class autoloading at the expense of some RAM in order to make server responses faster (~10 ms, saving 12% of the processing time of most requests).</small>
 5. Copy `app/config.example.yml` to `app/config.yml` and edit the new file using your favorite editor
 
     ```bash
