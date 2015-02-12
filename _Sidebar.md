@@ -13,4 +13,6 @@
 ## Development
 
 - [Getting Started](https://github.com/allejo/bzion/wiki/Developing-Bzion)
+- Public API
+    - [LeagueOverseer](https://github.com/allejo/bzion/wiki/API-LeagueOverseer)
 - Documentation
