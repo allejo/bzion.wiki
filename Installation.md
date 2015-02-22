@@ -60,7 +60,7 @@ There are two methods for installing BZiON, a guided method and a manual method.
     nano app/config.yml
     ```
 
-6. Create a MySQL database using the data defined in the `DATABASE.sql` file
+6. Create a MySQL database using the data defined in the `migrations/DATABASE.sql` file
 7. Apply the database migrations
 
     ```bash
