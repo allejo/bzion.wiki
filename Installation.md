@@ -70,7 +70,7 @@ There are two methods for installing BZiON, a guided method and a manual method.
 8. Clear the cache for the production environment
 
     ```bash
-    app/console cache:clear -e prod
+    composer clear prod
     ```
 
 9. Initialize the changelog so that you don't see what changed before your installation
