@@ -16,4 +16,4 @@ Like all code, BZiON has its own requirements so make sure you meet all these re
 ### Apache Modules
 
 - mod_rewrite
-- mod_cloudflare
+- mod_cloudflare (if you're using CloudFlare)
