@@ -16,3 +16,4 @@
 - Public API
     - [LeagueOverseer](https://github.com/allejo/bzion/wiki/API-LeagueOverseer)
 - Documentation
+    - [Timestamps](https://github.com/allejo/bzion/wiki/Timestamps)
