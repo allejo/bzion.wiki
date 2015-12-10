@@ -24,6 +24,12 @@ If you get errors about the cache folder not being writeable, you should make su
 chmod -R a+rwx app/cache
 ```
 
+### Adding sample data
+To make testing easier, you can use our `sampleData.php` script to add sample data to the database:
+```bash
+php tests/sampleData.php
+```
+
 ## Running tests
 First of all, you need to update your config with a database for testing (that can be the same as your regular database) -- just add the following to `app/config.yml`:
 ```yaml
