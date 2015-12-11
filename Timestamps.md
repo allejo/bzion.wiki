@@ -3,6 +3,8 @@ Most models in BZiON have at least one timestamp associated with them. As such, 
 ## Database
 All timestamps in the MySQL database are stored using the `datetime` format in the UTC timezone. That will prevent any issues caused when the database is transferred to another timezone, and even keep us unaffected from the [Year 2038 problem](https://en.wikipedia.org/wiki/Year_2038_problem)! BZiON provides methods that will convert a timestamp to and from its MySQL representation.
 
+Note that you should use the **`UTC_TIMESTAMP()`** MySQL method instead of `NOW()` when storing current timestamps directly to the database, since `NOW()` will incorrectly use the local timezone.
+
 ## TimeDate class
 BZiON uses the [\TimeDate](https://github.com/allejo/bzion/blob/master/src/TimeDate.php) class to represent all timestamps. TimeDate is an extension of the [Carbon](https://github.com/briannesbitt/Carbon) library, which is itself an extension of PHP's original [DateTime](http://php.net/manual/en/class.datetime.php) class. Carbon provides a great amount of helper methods that make working with timestamps much easier and more intuitive, about which you can read in [Carbon's documentation page](http://carbon.nesbot.com/docs/).
 
