@@ -76,7 +76,7 @@ There are two methods for installing BZiON, a guided method and a manual method.
 9. Initialize the changelog so that you don't see what changed before your installation
 
     ```bash
-    app/console bzion:changes --read
+    app/console bzion:changes --read -e prod
     ```
 
 10. Make sure that the app and web/assets/imgs/avatars/ directories are writable by you and the web server:
@@ -89,5 +89,5 @@ There are two methods for installing BZiON, a guided method and a manual method.
 12. Make sure that everything works and congratulate yourself for the hard work
 
     ```bash
-    app/console bzion:success
+    app/console bzion:success -e prod
     ```
