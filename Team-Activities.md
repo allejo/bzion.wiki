@@ -1,0 +1,1 @@
+![Activity function graph](http://vacuum.helit.tech/actvt.png)
