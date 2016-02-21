@@ -8,7 +8,7 @@
 
 #### Manual upgrade
 
-1. Pull the latest code from git ([Read more about pulling a stable release](#user-content-pulling-a-stable-release)):
+1. Pull the latest code from git ([Read more about pulling a stable release](#pulling-a-stable-release)):
 
     ```bash
     git pull origin master
@@ -37,7 +37,7 @@
 #### Ultra-manual upgrade
 If you feel that the manual upgrade is too automatic for you, you can follow the following guide:
 
-1. Pull the latest code from git ([Read more about pulling a stable release](#user-content-pulling-a-stable-release)):
+1. Pull the latest code from git ([Read more about pulling a stable release](#pulling-a-stable-release)):
 
     ```bash
     git pull origin master
