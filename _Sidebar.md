@@ -13,6 +13,7 @@
 ## Usage
 
 - [Upgrading](https://github.com/allejo/bzion/wiki/Upgrading)
+
 ### Handy commands
 - ```app/upgrade.sh```
 - ```composer clear```
