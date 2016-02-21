@@ -14,10 +14,6 @@
 
 - [Upgrading](https://github.com/allejo/bzion/wiki/Upgrading)
 
-### Handy commands
-- ```app/upgrade.sh```
-- ```composer clear```
-
 ## Development
 
 - [Getting Started](https://github.com/allejo/bzion/wiki/Developing-Bzion)
