@@ -85,13 +85,13 @@ If you feel that the manual upgrade is too automatic for you, you can follow the
 ### Pulling a stable release
 BZiON's master branch might contain a lot of untested code. If you want to be sure that you are running a stable enough version, you can checkout the latest tagged commit, instead of pulling directly from git:
 
-    ```bash
-    # Get new commits and tags from remote
-    git fetch
+  ```bash
+  # Get new commits and tags from remote
+  git fetch
 
-    # Get latest tag name
-    latestTag=$(git describe --tags `git rev-list --tags --max-count=1`)
+  # Get latest tag name
+  latestTag=$(git describe --tags `git rev-list --tags --max-count=1`)  
 
-    # Checkout latest tag
-    git checkout $latestTag
-    ```
+  # Checkout latest tag
+  git checkout $latestTag
+  ```
