@@ -15,7 +15,7 @@ There are two methods for installing BZiON, a guided method and a manual method.
 
 3. Install the required libraries using Composer via the `composer.phar` file
 
-      `composer create-project allejo/bzion --keep-vcs --no-dev -s dev .`
+      `composer create-project allejo/bzion --keep-vcs --no-dev .`
 
 4. Make sure that the app and web/assets/imgs/avatars/ directories are writable by you and the web server:
 
