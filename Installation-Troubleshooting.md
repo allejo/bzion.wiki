@@ -33,7 +33,7 @@ mysqli.allow_local_infile = On
 SQLSTATE[42000]: Syntax error or access violation: 1067 Invalid default value for 'end_time'
 ```
 
-If you're getting this error, that means something's wrong with your `migration_log` table. To fix this, change the default value for the `end_time` column to `CURRENT_TIMESTAMP`.
+If you're getting this error, that means something's wrong with your `migration_log` table. To fix this, change the default value for the `end_time` column to NULL and ensure that the column is nullable.
 
 ### Integrity Constraint for Player Elo Calculations
 
